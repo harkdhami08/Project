@@ -24,15 +24,15 @@ const PlaceOrder = () => {
 
   // User input form state
   const [formData, setFormData] = useState({
-    firstName: "Hark",
-    lastName: "Dhami",
-    email: "harkdhami@gmail.com",
-    district: "Kanchanpur",
-    city: "Mahendranagar",
-    state: "Sudurpashchim",
-    zipCode: "10400",
-    country: "Nepal",
-    phone: "9862460586",
+    firstName: "",
+    lastName: "",
+    email: "",
+    district: "",
+    city: "",
+    state: "",
+    zipCode: "",
+    country: "",
+    phone: "",
   });
 
   //Input handler for updating form fields

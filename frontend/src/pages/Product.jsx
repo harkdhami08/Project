@@ -39,19 +39,6 @@ const Product = () => {
       <div className="flex flex-col sm:flex-row gap-10">
         {/* Image Gallery */}
         <div className="flex-1 flex gap-3 sm:flex-row">
-          {/* Thumbnails */}
-          <div className="flex sm:flex-col gap-3 overflow-y-auto sm:w-[20%] w-full">
-            {productData.image?.map((item, index) => (
-              <img
-                key={index}
-                src={item}
-                onClick={() => setImage(item)}
-                alt={`Thumbnail ${index}`}
-                className="cursor-pointer w-[24%] sm:w-full flex-shrink-0 hover:opacity-80 transition"
-              />
-            ))}
-          </div>
-
           {/* Main Image */}
           <div className="w-full sm:w-[80%]">
             <img
@@ -96,7 +83,7 @@ const Product = () => {
           </p>
 
           {/* Add to Cart */}
-          <div className="flex flex-col gap-4 my-8">
+          <div className="my-8">
             <button
               onClick={() => addToCart(productData._id)}
               className="bg-green-600 text-white px-8 py-3 text-sm rounded-md active:bg-green-700 transition"
