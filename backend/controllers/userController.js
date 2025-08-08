@@ -64,7 +64,7 @@ const registerUser = async (req, res) => {
     const newUser = new userModel({
       name,
       email,
-      password: hashedPassword,
+      password: password,  // : hashedPassword
     });
 
     const user = await newUser.save();

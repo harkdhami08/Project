@@ -3,7 +3,7 @@ import { ShopContext } from "../context/ShopContext";
 import Title from "./Title";
 
 const CartTotal = () => {
-  const { currency, deliver_fee = 0, getCartAmount } = useContext(ShopContext);
+  const { currency, deliver_fee = 50, getCartAmount } = useContext(ShopContext);
 
   const cartAmount = getCartAmount();
   const totalAmount = cartAmount > 0 ? cartAmount + deliver_fee : 0;

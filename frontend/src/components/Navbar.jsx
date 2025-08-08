@@ -41,12 +41,12 @@ const Navbar = () => {
           <NavLink to="/collection" className="flex flex-col items-center gap-1">
             <p>PRODUCTS</p>
           </NavLink>
-          <NavLink to="/about" className="flex flex-col items-center gap-1">
+          <div className="flex flex-col items-center gap-1">
             <p>ABOUT</p>
-          </NavLink>
-          <NavLink to="/contact" className="flex flex-col items-center gap-1">
+          </div>
+          <div className="flex flex-col items-center gap-1">
             <p>CONTACT</p>
-          </NavLink>
+          </div>
         </ul>
 
         <div className="flex items-center gap-6">
@@ -61,9 +61,9 @@ const Navbar = () => {
             <img src={assets.profile_icon} className="w-5" alt="profile" />
             <div className="group-hover:block hidden absolute right-0 pt-4">
               <div className="flex flex-col gap-2 w-36 py-3 px-5 bg-sky-100 text-gray-500 rounded">
-                <Link to="/profile" className="hover:text-black">
+                <div className="hover:text-black">
                   My Profile
-                </Link>
+                </div>
                 <Link to="/orders" className="hover:text-black">
                   Orders
                 </Link>
